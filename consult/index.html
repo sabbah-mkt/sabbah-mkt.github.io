@@ -9,18 +9,18 @@
 <meta property="og:image" content="/assets/me.jpg">
 <link rel="stylesheet" href="/style.css">
 <style>
-.form{background:#fff;border-radius:26px;padding:26px 28px;box-shadow:0 22px 44px -26px rgba(18,19,22,.35);margin:20px 0}
+.form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px 28px;box-shadow:0 22px 44px -26px rgba(18,19,22,.35);margin:20px 0}
 .form label{display:block;font-weight:700;font-size:17px;margin:18px 0 6px}
 .form label:first-child{margin-top:0}
 .form input,.form textarea,.form select{width:100%;font-family:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:12px 16px;line-height:1.6}
 .form textarea{min-height:120px;resize:vertical}
-.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--acc);background:#fff}
+.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--acc);background:#2A2A28}
 .form .hint{font-size:14px;color:var(--mut);margin:4px 2px 0}
 .grp{font-weight:700;font-size:15px;color:var(--acc);margin:14px 0 2px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .chips label{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:600;font-size:16px;background:var(--bg);border:2px solid var(--line);border-radius:30px;padding:8px 16px;cursor:pointer}
 .chips input{width:auto;margin:0}
-.chips label:has(input:checked){border-color:var(--ink);background:var(--hi)}
+.chips label:has(input:checked){border-color:var(--hi);background:var(--hi);color:var(--dark)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
 .steps li{counter-increment:s;position:relative;padding:6px 52px 6px 0;margin-bottom:8px}
 .steps li::before{content:counter(s);position:absolute;right:0;top:4px;width:36px;height:36px;border-radius:50%;background:var(--hi);font-family:Inter;font-weight:800;display:flex;align-items:center;justify-content:center}

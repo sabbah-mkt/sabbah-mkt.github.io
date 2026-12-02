@@ -93,3 +93,24 @@ header.top nav{width:100%;justify-content:center;white-space:nowrap}
 header.top nav a{font-size:15px;padding:6px 10px}
 .reelgrid{grid-template-columns:1fr 1fr;gap:12px}.reelgrid h3{font-size:15px}
 .how{grid-template-columns:1fr}}
+/* v2 — dark charcoal (2026-12-02, طلبه: متل الوضع الليلي تبع Claude). النسخة الفاتحة: _tools/style.light.css */
+:root{--bg:#262624;--ink:#F3F1EA;--acc:#8A9BFF;--hi:#E9C75A;--mut:#A8A59C;--card:#30302E;--line:#3D3D3A;--dark:#1F1E1D;color-scheme:dark}
+body{background:#262624;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:28px 28px;color:var(--ink)}
+.lead,.card p,.how p{color:#CFCCC3}
+.card,.shot,.reelgrid a,.how div,.list15,ol.steps li,table{background:var(--card);border:1px solid var(--line);box-shadow:none}
+th{background:#2A2A28} code.i{background:#2A2A28;border-color:var(--line);color:var(--ink)}
+.note{background:#34301F;border-inline-start-color:var(--hi)} .warn{background:#3A2626;border-inline-start-color:var(--bad)}
+.btn{background:var(--ink);color:var(--dark);box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.btn:hover{background:var(--acc);color:var(--dark);box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.btn.alt{background:transparent;color:var(--ink);border-color:#5A5A56}
+.btn.alt:hover{background:var(--ink);color:var(--dark);border-color:var(--ink)}
+.btn.hi{background:var(--hi);color:var(--dark)} .btn.hi:hover{background:#F2D272;color:var(--dark)}
+.tag{background:var(--hi);color:var(--dark)}
+h1 mark{background:linear-gradient(transparent 62%,rgba(233,199,90,.45) 62%)}
+.me{border-color:#3A3A37}
+header.top nav a:hover{background:var(--card)}
+.cta-box{background:#1C1C1A;border:1px solid var(--line)} .cta-box p{color:#CFCCC3}
+.cta-box .btn{background:var(--hi);color:var(--dark)} .cta-box .btn.alt{background:transparent;color:var(--ink);border-color:#5A5A56}
+ol.steps li::before{color:var(--dark)}
+.reelgrid a:hover{box-shadow:0 20px 40px -24px rgba(0,0,0,.7)}
+@media print{body{background:#fff;color:#121316}}

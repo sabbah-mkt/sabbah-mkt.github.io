@@ -10,16 +10,16 @@
 <link rel="stylesheet" href="/style.css">
 <style>
 .tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:14px 0 30px}
-.tcard{background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 22px 44px -26px rgba(18,19,22,.35);display:flex;flex-direction:column;gap:8px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 22px 44px -26px rgba(18,19,22,.35);display:flex;flex-direction:column;gap:8px}
 .tcard .hd{display:flex;align-items:center;gap:10px}
 .tcard img{width:40px;height:40px;object-fit:contain}
 .tcard h3{margin:0;font-family:Inter;font-weight:800;font-size:19px;direction:ltr}
 .tcard p{margin:0;font-size:15.5px;flex:1}
 .tcard .btn{align-self:flex-start;font-size:15px;padding:9px 18px;margin:4px 0 0}
-.tmap{background:#fff;border-radius:22px;padding:14px 18px;margin:16px 0;box-shadow:0 22px 44px -26px rgba(18,19,22,.35)}
+.tmap{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 18px;margin:16px 0;box-shadow:0 22px 44px -26px rgba(18,19,22,.35)}
 .tmap .r{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.tmap .r:last-child{border:0}
 .tmap .lb{width:150px;flex:none;font-weight:700;font-size:16px}
-.tmap .ic{flex:1;text-align:center;font-family:Inter;font-size:11px;font-weight:700;color:#444;direction:ltr}
+.tmap .ic{flex:1;text-align:center;font-family:Inter;font-size:11px;font-weight:700;color:var(--mut);direction:ltr}
 .tmap .ic img{width:34px;height:34px;object-fit:contain;display:block;margin:0 auto 3px}
 @media (max-width:640px){.tmap .lb{width:90px;font-size:14px}.tmap .ic img{width:28px;height:28px}.tmap .ic{font-size:9px}}
 </style>
