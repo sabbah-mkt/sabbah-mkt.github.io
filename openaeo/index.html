@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://sabbah-mkt.github.io/openaeo/">
+<title>أداة OpenAEO: افحص ظهور مشروعك في إجابات الذكاء الاصطناعي | sabbah.mkt</title>
+<meta name="description" content="أداة OpenAEO المجانية مفتوحة المصدر: تفحص ظهور مشروعك في ChatGPT وGemini وClaude، وتقارنك بمنافسيك، وتعطيك قائمة إصلاحات مرتبة. طريقة التثبيت والاستخدام.">
+<meta property="og:title" content="أداة OpenAEO: افحص ظهور مشروعك في إجابات الذكاء الاصطناعي">
+<meta property="og:image" content="/assets/openaeo-card.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="/">sabbah<b></b><i>mkt</i></a>
+<nav><a href="/#services">الخدمات</a><a href="/free/">ملفات مجانية</a><a href="/consult/">استشارة</a><a href="/#contact">التواصل</a></nav></header>
+
+<section class="hero">
+<span class="tag">FREE TOOL 07</span>
+<h1>أداة مجانية <mark>تحسّن ظهورك</mark> في أدوات الذكاء الاصطناعي</h1>
+<p class="lead"><bdi dir="ltr">OpenAEO</bdi> مهارة (<bdi dir="ltr">skill</bdi>) مجانية ومفتوحة المصدر من شركة <bdi dir="ltr">Jam</bdi>، تعمل داخل <bdi dir="ltr">Claude Code</bdi> وأدوات الذكاء الاصطناعي الأخرى. تفحص ظهور مشروعك في إجابات <bdi dir="ltr">ChatGPT</bdi> و<bdi dir="ltr">Gemini</bdi> و<bdi dir="ltr">Claude</bdi>، كما يفحص <bdi dir="ltr">Google</bdi> موقعك لتحسين محركات البحث (<bdi dir="ltr">SEO</bdi>)… لكن للذكاء الاصطناعي.</p>
+<a class="btn hi" href="https://github.com/wespreadjam/openaeo" target="_blank" rel="noopener">صفحة الأداة على GitHub</a><a class="btn alt" href="#install">طريقة التثبيت</a>
+</section>
+
+<h2>ماذا تفعل الأداة؟</h2>
+<div class="grid">
+<div class="card"><h3>1. ماذا يسأل عميلك؟</h3><p>تكتب من 20 إلى 30 سؤالاً يطرحها عملاؤك على الذكاء الاصطناعي، وتطرحها على <bdi dir="ltr">Claude</bdi> فعلياً، وتجهّز الأسئلة نفسها لتلصقها في <bdi dir="ltr">ChatGPT</bdi> و<bdi dir="ltr">Gemini</bdi> و<bdi dir="ltr">Perplexity</bdi> وغيرها.</p></div>
+<div class="card"><h3>2. اسمك أم اسم منافسك؟</h3><p>تقيس كم مرة يُذكر اسمك، وكم مرة يُستشهد بموقعك، وكم مرة يُرشَّح مشروعك، مقارنةً بمنافسيك، وتوضّح لماذا يتقدّمون عليك.</p></div>
+<div class="card"><h3>3. ماذا تصلح لتظهر أنت؟</h3><p>تفحص موقعك (<bdi dir="ltr">robots.txt</bdi> لزواحف الذكاء الاصطناعي، و<bdi dir="ltr">llms.txt</bdi>، و<bdi dir="ltr">schema</bdi>)، ثم تعطيك قائمة إصلاحات مرتّبة حسب الأولوية، مع دليل لكل إصلاح.</p></div>
+</div>
+<div class="note">الأداة مجانية بالكامل برخصة <bdi dir="ltr">MIT</bdi>، ولا تحتاج مفاتيح <bdi dir="ltr">API</bdi> ولا أدوات مدفوعة. ويمكنك إعادة الفحص لاحقاً لترى أثر الإصلاحات.</div>
+
+<h2 id="install">طريقة التثبيت</h2>
+<ol class="steps">
+<li><b>تحتاج إلى <bdi dir="ltr">Claude Code</bdi>.</b><br><a class="btn" href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank" rel="noopener">تنزيل Claude Code</a></li>
+<li><b>أضف الأداة</b> بكتابة هذين السطرين داخل <bdi dir="ltr">Claude Code</bdi>، كلٌّ على حدة:
+<pre>/plugin marketplace add wespreadjam/openaeo
+/plugin install openaeo@jam</pre></li>
+<li><b>شغّل الفحص</b> واكتب رابط موقعك:
+<pre>run an OpenAEO audit for yoursite.com</pre></li>
+</ol>
+
+<h2>لماذا يهمّك هذا؟</h2>
+<p>صار كثير من الناس يأخذون الإجابة جاهزة من الذكاء الاصطناعي بدل البحث بأنفسهم، والذكاء الاصطناعي لا يعرض عشر نتائج، بل يرشّح بضعة أسماء فقط. هذا ما يُسمّى <bdi dir="ltr">AEO</bdi> أو <bdi dir="ltr">GEO</bdi>: أي تحسين الظهور في محركات الذكاء الاصطناعي. والسؤال لم يعد «هل أظهر أولاً في <bdi dir="ltr">Google</bdi>؟» بل «هل يرشّحني الذكاء الاصطناعي؟».</p>
+<p>وعندما نُشرت الأداة على منصة <bdi dir="ltr">X</bdi>، تجاوز منشورها نصف مليون مشاهدة.</p>
+<p class="src">المعلومات من صفحة الأداة الرسمية على <a href="https://github.com/wespreadjam/openaeo" dir="ltr">GitHub</a> وصفحة <a href="https://www.spreadjam.com/open-source" dir="ltr">Jam</a>، وعدد المشاهدات من متتبّع <bdi dir="ltr">Doomers AI</bdi>. تم التحقق بتاريخ 5 كانون الأول 2026.</p>
+
+<div class="cta-box">
+<h3>تريد أدوات مثل هذه؟</h3>
+<p>أنشر باستمرار أداةً مجانية مفيدة مع طريقة استخدامها. تابعني على إنستغرام ليصلك كل جديد.</p>
+<a class="btn" href="https://www.instagram.com/sabbah.mkt/">تابع <bdi dir="ltr">@sabbah.mkt</bdi></a><a class="btn alt" href="/free/">بقية الملفات</a>
+</div>
+
+<footer>© 2026 sabbah.mkt</footer>
+</div>
+</body>
+</html>
