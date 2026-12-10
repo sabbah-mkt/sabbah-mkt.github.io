@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://sabbah-mkt.github.io/find-skills/">
+<title>find-skills: المهارة التي تجد لـ Claude كل المهارات الأخرى | sabbah.mkt</title>
+<meta name="description" content="find-skills مهارة مجانية من Vercel، الأولى على skills.sh بأكثر من 4.7 مليون تثبيت: تصف ما تريد، فتبحث لك بين أكثر من مليون ونصف مهارة وتثبّت الأنسب. طريقة التثبيت والاستخدام وفحص الأمان.">
+<meta property="og:title" content="find-skills: المهارة التي تجد لـ Claude كل المهارات الأخرى">
+<meta property="og:image" content="/assets/find-skills-card.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="/">sabbah<b></b><i>mkt</i></a>
+<nav><a href="/#services">الخدمات</a><a href="/free/">ملفات مجانية</a><a href="/consult/">استشارة</a><a href="/#contact">التواصل</a></nav></header>
+
+<section class="hero">
+<span class="tag">FREE TOOL 08</span>
+<h1>مهارة واحدة <mark>تجد لك كل المهارات</mark> الأخرى</h1>
+<p class="lead"><bdi dir="ltr">find-skills</bdi> مهارة (<bdi dir="ltr">skill</bdi>) مجانية من شركة <bdi dir="ltr">Vercel</bdi>، وهي الأكثر تثبيتاً على موقع <bdi dir="ltr">skills.sh</bdi>: أكثر من 4.7 مليون تثبيت. تصف لـ <bdi dir="ltr">Claude</bdi> ما تريد أن تنجزه، فتبحث لك بين أكثر من مليون ونصف مهارة، وترشّح الأفضل، وتثبّتها بعد موافقتك.</p>
+<a class="btn hi" href="https://skills.sh/vercel-labs/skills/find-skills" target="_blank" rel="noopener">صفحة المهارة على skills.sh</a><a class="btn alt" href="#install">طريقة التثبيت</a>
+</section>
+
+<h2>كيف تعمل؟</h2>
+<div class="grid">
+<div class="card"><h3>1. تقول ما تريد</h3><p>بكلام عادي وبمهمة محددة، مثل: «أريد مهارة لإعلانات <bdi dir="ltr">Google</bdi>». كلما كانت المهمة أدق، كانت النتيجة أفضل.</p></div>
+<div class="card"><h3>2. تبحث بدلاً منك</h3><p>تبدأ بقائمة الأكثر تثبيتاً على <bdi dir="ltr">skills.sh</bdi>، ثم تبحث في المكتبة كلها بالأمر <bdi dir="ltr">npx skills find</bdi>.</p></div>
+<div class="card"><h3>3. تفحص قبل أن ترشّح</h3><p>تفضّل المهارات التي تجاوزت 1,000 تثبيت، ومن مصادر معروفة مثل <bdi dir="ltr">Anthropic</bdi> و<bdi dir="ltr">Vercel</bdi> و<bdi dir="ltr">Microsoft</bdi>، وتنظر إلى عدد النجوم على <bdi dir="ltr">GitHub</bdi>.</p></div>
+<div class="card"><h3>4. تثبّت ما تختاره</h3><p>تعرض عليك الخيارات مع عدد التثبيتات ورابط كل مهارة، ثم تثبّت التي تختارها. وتكرّر الخطوات نفسها مع كل مهمة جديدة.</p></div>
+</div>
+<div class="note">جرّبناها: طلبنا مهارة لإعلانات <bdi dir="ltr">Google</bdi>، فظهرت في أول النتائج مهارات رسمية من <bdi dir="ltr">Google</bdi> نفسها بأكثر من 11 ألف تثبيت.</div>
+
+<h2 id="install">طريقة التثبيت</h2>
+<ol class="steps">
+<li><b>تحتاج إلى <bdi dir="ltr">Claude Code</bdi></b> (أو أداة مشابهة مثل <bdi dir="ltr">Codex</bdi> أو <bdi dir="ltr">Cursor</bdi>)، وإلى <bdi dir="ltr">Node.js</bdi> على جهازك.<br><a class="btn" href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank" rel="noopener">تنزيل Claude Code</a></li>
+<li><b>ثبّت المهارة</b> بلصق هذا الأمر في الطرفية (<bdi dir="ltr">Terminal</bdi> على ماك، أو <bdi dir="ltr">PowerShell</bdi> على ويندوز):
+<pre>npx skills add vercel-labs/skills --skill find-skills -g -a claude-code</pre>
+الخيار <bdi dir="ltr">-g</bdi> يجعلها تعمل في كل مشاريعك. أو اطلب من <bdi dir="ltr">Claude Code</bdi> نفسه أن يشغّل الأمر لك.</li>
+<li><b>افتح جلسة جديدة</b> في <bdi dir="ltr">Claude Code</bdi>، ثم اكتب طلبك بهذا الشكل:
+<pre>Find me a skill for running Google Ads. Show me the options with installs and source, and ask me before installing anything.</pre></li>
+</ol>
+
+<h2>قبل أن تقول «ثبّت»</h2>
+<p>الأشهر ليس دائماً الأكثر أماناً. لكل مهارة على <bdi dir="ltr">skills.sh</bdi> صفحة فحص أمني من ثلاث جهات: <bdi dir="ltr">Gen</bdi> و<bdi dir="ltr">Socket</bdi> و<bdi dir="ltr">Snyk</bdi>. وحتى <bdi dir="ltr">find-skills</bdi> نفسها نالت تحذيراً متوسطاً من <bdi dir="ltr">Snyk</bdi>، لأنها تقرأ مهارات نشرها أشخاص آخرون.</p>
+<ul class="steps">
+<li>افتح صفحة المهارة واقرأ نتيجة الفحص الأمني.</li>
+<li>تأكّد من صاحبها، ومن عدد تثبيتاتها ونجومها.</li>
+<li>عند الموافقة تثبّت المهارة دون سؤال إضافي، لذلك اطلب صراحةً: «اسألني قبل أن تثبّت».</li>
+</ul>
+
+<h2>لتبقى داخل مشروع معيّن</h2>
+<p>إذا أردتها لمشروع واحد فقط، شغّل الأمر داخل مجلد المشروع من دون <bdi dir="ltr">-g</bdi>. تُحفظ المهارة في <bdi dir="ltr">.claude/skills</bdi> داخل المشروع، ويُكتب ملف <bdi dir="ltr">skills-lock.json</bdi>، فيعيد الأمر <bdi dir="ltr">npx skills install</bdi> المهارات نفسها على أي جهاز آخر. وللتحديث لاحقاً: <bdi dir="ltr">npx skills update</bdi>.</p>
+<p class="src">المعلومات من صفحة المهارة على <a href="https://skills.sh/vercel-labs/skills/find-skills" dir="ltr">skills.sh</a> ومستودعها على <a href="https://github.com/vercel-labs/skills" dir="ltr">GitHub</a> (رخصة MIT)، والتجربة أُجريت على جهازنا. تم التحقق بتاريخ 9 كانون الأول 2026.</p>
+
+<div class="cta-box">
+<h3>تريد أدوات مثل هذه؟</h3>
+<p>أنشر باستمرار أداةً مجانية مفيدة مع طريقة استخدامها. تابعني على إنستغرام ليصلك كل جديد.</p>
+<a class="btn" href="https://www.instagram.com/sabbah.mkt/">تابع <bdi dir="ltr">@sabbah.mkt</bdi></a><a class="btn alt" href="/free/">بقية الملفات</a>
+</div>
+
+<footer>© 2026 sabbah.mkt</footer>
+</div>
+</body>
+</html>
