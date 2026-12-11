@@ -43,7 +43,7 @@ ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:18px
 .src{font-size:15px;color:var(--mut)} .src a{word-break:break-all}
 footer{margin:70px 0 30px;padding-top:22px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
 .hero.me-row{display:grid;grid-template-columns:1fr 230px;gap:34px;align-items:center}
-.me{width:230px;height:230px;border-radius:50%;border:7px solid var(--hi);object-fit:cover;display:block;box-shadow:0 22px 44px -26px rgba(18,19,22,.5)}
+.me{width:230px;height:230px;border-radius:50%;border:0;object-fit:cover;display:block;box-shadow:0 22px 44px -26px rgba(18,19,22,.5)}
 .card .lbl{font-family:Inter;font-weight:800;font-size:13px;letter-spacing:.05em;color:var(--acc);direction:ltr;display:block;margin-bottom:6px}
 .card .btn{margin:10px 0 0}
 .svc .card{border-top:6px solid var(--hi)}
