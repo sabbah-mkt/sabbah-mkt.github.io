@@ -114,3 +114,12 @@ header.top nav a:hover{background:var(--card)}
 ol.steps li::before{color:var(--dark)}
 .reelgrid a:hover{box-shadow:0 20px 40px -24px rgba(0,0,0,.7)}
 @media print{body{background:#fff;color:#121316}}
+/* v3 — English pages (/en/) + EN | عربي switch (2026-12-12) */
+html[dir=ltr] body{direction:ltr;font-family:Inter,"Readex Pro",system-ui,sans-serif}
+html[dir=ltr] header.top nav{direction:ltr}
+html[dir=ltr] h1,html[dir=ltr] h2{letter-spacing:-.01em}
+html[dir=ltr] th,html[dir=ltr] td{text-align:left}
+header.top nav a.lng{font-family:Inter;font-weight:800;font-size:14px;border:1px solid var(--line);padding:6px 12px;margin-inline-start:6px}
+header.top nav a.lng:hover{border-color:var(--acc)}
+.lng-float{position:absolute;top:16px;inset-inline-end:16px;font-family:Inter;font-weight:800;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:30px;padding:6px 12px}
+.lng-float:hover{border-color:var(--acc)}

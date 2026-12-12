@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-alt="/consult/">
+<head>
+<link rel="canonical" href="https://sabbah-mkt.github.io/en/consult/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a consultation | sabbah.mkt</title>
+<meta name="description" content="Book a consultation on digital marketing or AI: fill in the short form and send it to me on Instagram to set the time.">
+<meta property="og:title" content="Book a consultation | sabbah.mkt">
+<meta property="og:image" content="/assets/me.jpg">
+<link rel="alternate" hreflang="ar" href="https://sabbah-mkt.github.io/consult/"><link rel="alternate" hreflang="en" href="https://sabbah-mkt.github.io/en/consult/">
+<script src="/lang.js"></script>
+<link rel="stylesheet" href="/style.css">
+<style>
+.form{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px 28px;box-shadow:0 22px 44px -26px rgba(18,19,22,.35);margin:20px 0}
+.form label{display:block;font-weight:700;font-size:17px;margin:18px 0 6px}
+.form label:first-child{margin-top:0}
+.form input,.form textarea,.form select{width:100%;font-family:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:12px 16px;line-height:1.6}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--acc);background:#2A2A28}
+.form .hint{font-size:14px;color:var(--mut);margin:4px 2px 0}
+.grp{font-weight:700;font-size:15px;color:var(--acc);margin:14px 0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.chips label{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:600;font-size:16px;background:var(--bg);border:2px solid var(--line);border-radius:30px;padding:8px 16px;cursor:pointer}
+.chips input{width:auto;margin:0}
+.chips label:has(input:checked){border-color:var(--hi);background:var(--hi);color:var(--dark)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps li{counter-increment:s;position:relative;padding:6px 0 6px 52px;margin-bottom:8px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:4px;width:36px;height:36px;border-radius:50%;background:var(--hi);font-family:Inter;font-weight:800;display:flex;align-items:center;justify-content:center}
+#status{margin-top:14px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="/en/">sabbah<b></b><i>mkt</i></a>
+<nav><a href="/en/#services">Services</a><a href="/en/free/">Free files</a><a href="/en/#contact">Contact</a><a class="lng" href="/consult/" data-lang="ar" hreflang="ar" lang="ar">عربي</a></nav></header>
+
+<section class="hero">
+<span class="tag">CONSULTATION</span>
+<h1>Book a <mark>one-to-one</mark> consultation</h1>
+<p class="lead">I work in two separate areas: <b>digital marketing</b> and <b>AI</b>. Pick what fits you from either one, fill in the short form, then send it to me on Instagram so we can set the time and details.</p>
+</section>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li>Fill in the form below (two minutes).</li>
+<li>Tap “Send on Instagram”: the site copies your request and opens my Instagram chat.</li>
+<li>Paste the message and send it. I reply with the time and how to pay.</li>
+</ol>
+
+<form class="form" id="f" onsubmit="return false">
+<label for="name">Name</label>
+<input id="name" autocomplete="name" placeholder="Your name" required>
+
+<label for="biz">What is your business or account?</label>
+<input id="biz" placeholder="e.g. clothing store, content creator, clinic, restaurant…">
+
+<label>What do you need? (pick any, from either area)</label>
+<div class="grp">Digital marketing</div>
+<div class="chips" id="needsM">
+<label><input type="checkbox" value="Marketing strategy"> Marketing strategy</label>
+<label><input type="checkbox" value="Ad campaigns"> Ad campaigns</label>
+<label><input type="checkbox" value="Social media management"> Social media management</label>
+<label><input type="checkbox" value="Content production"> Content production</label>
+<label><input type="checkbox" value="Account audit and growth"> Account audit and growth</label>
+</div>
+<div class="grp">AI</div>
+<div class="chips" id="needsA">
+<label><input type="checkbox" value="AI images"> AI images</label>
+<label><input type="checkbox" value="AI video"> AI video</label>
+<label><input type="checkbox" value="Messages and workflow automation"> Messages and workflow automation</label>
+<label><input type="checkbox" value="Choosing AI tools for my work"> Choosing AI tools for my work</label>
+<label><input type="checkbox" value="AI training"> AI training</label>
+</div>
+<div class="grp">Other</div>
+<div class="chips" id="needsO">
+<label><input type="checkbox" value="Not sure yet, I need guidance"> Not sure yet, I need guidance</label>
+</div>
+
+<label for="goal">What do you want to achieve?</label>
+<textarea id="goal" placeholder="Briefly: where you are now and what you want to reach."></textarea>
+
+<label for="link">Link to your account or site (optional)</label>
+<input id="link" placeholder="instagram.com/username">
+
+<label for="when">Best time for you</label>
+<select id="when">
+<option value="">Choose</option>
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+<option>Any time</option>
+</select>
+
+<p class="hint">No phone number needed. Everything happens in Instagram DMs.</p>
+<a class="btn hi" href="#" id="send">Send on Instagram</a>
+<a class="btn alt" href="#" id="copy">Copy text only</a>
+<div id="status" role="status"></div>
+</form>
+
+<div class="note"><b>Note:</b> the consultation is paid. I send you the price, details and payment method once we agree on a time.</div>
+
+<div class="cta-box">
+<h3>Want to start with something free?</h3>
+<p>Grab one of the free files and get to know how I work before you book.</p>
+<a class="btn" href="/en/free/">Free files</a><a class="btn alt" href="https://www.instagram.com/sabbah.mkt/">Follow @sabbah.mkt</a>
+</div>
+
+<footer>© 2026 sabbah.mkt</footer>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function build(){
+    function pick(id){return [].slice.call(document.querySelectorAll('#'+id+' input:checked')).map(function(x){return x.value}).join(', ')}
+    var m=pick('needsM'),a=pick('needsA'),o=pick('needsO');
+    var L=['Consultation request from sabbah.mkt','',
+      'Name: '+($('name').value.trim()||'—'),
+      'Field: '+($('biz').value.trim()||'—'),
+      'Digital marketing: '+(m||'—'),
+      'AI: '+(a||'—'),
+      (o?'Note: '+o:''),
+      'Goal: '+($('goal').value.trim()||'—')];
+    if($('link').value.trim())L.push('Link: '+$('link').value.trim());
+    if($('when').value)L.push('Best time: '+$('when').value);
+    return L.filter(function(x,i){return x!==''||i===1}).join('\n');
+  }
+  function valid(){
+    if(!$('name').value.trim()){$('status').textContent='Please write your name first.';$('name').focus();return false}
+    if(!$('goal').value.trim()){$('status').textContent='Please write your goal in a few words.';$('goal').focus();return false}
+    return true;
+  }
+  function copy(t){
+    if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t);
+    return new Promise(function(res,rej){try{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);res()}catch(e){rej(e)}});
+  }
+  $('copy').onclick=function(e){e.preventDefault();if(!valid())return;
+    copy(build()).then(function(){$('status').textContent='Request copied. Paste it in my Instagram chat: @sabbah.mkt'}).catch(function(){$('status').textContent='Could not copy automatically. Select the text by hand.'})};
+  $('send').onclick=function(e){e.preventDefault();if(!valid())return;
+    copy(build()).then(function(){
+      $('status').textContent='Request copied. In the chat, paste it and send.';
+      window.open('https://ig.me/m/sabbah.mkt','_blank','noopener');
+    }).catch(function(){window.open('https://ig.me/m/sabbah.mkt','_blank','noopener');$('status').textContent='Open the chat and write your request there.'})};
+})();
+</script>
+</body>
+</html>
