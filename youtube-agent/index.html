@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://sabbah-mkt.github.io/youtube-agent/">
+<title>YouTube Agent: إحدى عشرة مهارة مجانية تدير معك قناة يوتيوب | sabbah.mkt</title>
+<meta name="description" content="YouTube Agent حزمة مجانية من 11 مهارة لـ Claude (رخصة MIT): السكربت والهوك، العنوان مع الثمنيل، قراءة الاحتفاظ، الـ Shorts، الردود على الكومنتات، وخطة الأسبوع. طريقة التثبيت والاستخدام.">
+<meta property="og:title" content="YouTube Agent: فريق يوتيوب كامل في محادثة واحدة">
+<meta property="og:image" content="/assets/youtube-agent-card.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="/">sabbah<b></b><i>mkt</i></a>
+<nav><a href="/#services">الخدمات</a><a href="/free/">ملفات مجانية</a><a href="/consult/">استشارة</a><a href="/#contact">التواصل</a></nav></header>
+
+<section class="hero">
+<span class="tag">FREE TOOL 09</span>
+<h1>فريق يوتيوب كامل <mark>في محادثة واحدة</mark></h1>
+<p class="lead"><bdi dir="ltr">YouTube Agent</bdi> حزمة مجانية من 11 مهارة (<bdi dir="ltr">skills</bdi>) تعمل مع <bdi dir="ltr">Claude</bdi>، برخصة <bdi dir="ltr">MIT</bdi> وأكثر من 9,600 نجمة على <bdi dir="ltr">GitHub</bdi>. ترافقك في كل مرحلة من القناة: قبل التصوير، وقبل النشر، وبعده. لا تحتاج إلى تسجيل ولا إلى مفتاح <bdi dir="ltr">API</bdi>.</p>
+<a class="btn hi" href="https://github.com/Jakeschincariol/youtube-agent-skill" target="_blank" rel="noopener">المهارة على GitHub</a><a class="btn alt" href="#install">طريقة التثبيت</a>
+</section>
+
+<h2>ماذا تفعل في كل مرحلة؟</h2>
+<div class="grid">
+<div class="card"><h3>قبل التصوير</h3><p><bdi dir="ltr">/yt-plan</bdi> يخطط أسبوعك على قدر وقتك، و<bdi dir="ltr">/yt-viral</bdi> يجد ما ينجح الآن في مجالك، و<bdi dir="ltr">/yt-script</bdi> يكتب السكربت ويقيّم خمسة هوكات من 21 قالباً.</p></div>
+<div class="card"><h3>قبل النشر</h3><p><bdi dir="ltr">/yt-package</bdi> يراجع العنوان والثمنيل معاً، و<bdi dir="ltr">/yt-seo</bdi> يكتب الوصف والتاغات المفيدة، و<bdi dir="ltr">/yt-chapters</bdi> يصنع الفصول وفق قواعد يوتيوب.</p></div>
+<div class="card"><h3>بعد النشر</h3><p><bdi dir="ltr">/yt-retention</bdi> يحدد الثانية التي خرج فيها الناس من الفيديو، و<bdi dir="ltr">/yt-comment</bdi> يرد على الكومنتات بأسلوبك، و<bdi dir="ltr">/yt-shorts</bdi> يستخرج الـ <bdi dir="ltr">Shorts</bdi> من الفيديو الطويل.</p></div>
+<div class="card"><h3>للقناة كلها</h3><p><bdi dir="ltr">/yt-edit</bdi> يحوّل النص المفرّغ إلى قائمة مونتاج (الصمت والإعادات)، و<bdi dir="ltr">/yt-audit</bdi> يراجع القناة كلها وينتهي بإصلاح واحد فقط بدل عشرين.</p></div>
+</div>
+<div class="note">لا تنشر شيئاً وحدها: كل مهارة تجهّز النص وتسألك في النهاية «أنشره أم أعدّله؟»، والقرار والرفع لك.</div>
+
+<h2 id="install">طريقة التثبيت</h2>
+<ol class="steps">
+<li><b>تحتاج إلى <bdi dir="ltr">Claude Code</bdi></b>، وإلى <bdi dir="ltr">Python 3</bdi> لتعمل أدواتها الست.<br><a class="btn" href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank" rel="noopener">تنزيل Claude Code</a></li>
+<li><b>الأسهل:</b> الصق هذا في <bdi dir="ltr">Claude Code</bdi> وسيثبّتها بنفسه:
+<pre>https://github.com/Jakeschincariol/youtube-agent-skill
+
+Install this skill, then confirm /yt-script works.</pre></li>
+<li><b>أو كإضافة (<bdi dir="ltr">plugin</bdi>)</b>، اكتب داخل <bdi dir="ltr">Claude Code</bdi> هذين الأمرين بالترتيب:
+<pre>/plugin marketplace add Jakeschincariol/youtube-agent-skill
+/plugin install youtube-agent</pre></li>
+<li><b>افتح جلسة جديدة</b> وابدأ بأي أمر، مثل:
+<pre>/yt-script a video about editing reels on your phone</pre></li>
+</ol>
+
+<h2>خطوة تصنع الفرق: ملف صوتك</h2>
+<p>كل المهارات تقرأ ملفاً اسمه <bdi dir="ltr">voice.md</bdi> فيه أسلوبك في الكلام. انسخ القالب <bdi dir="ltr">templates/voice.md</bdi> من المستودع إلى <bdi dir="ltr">~/.claude/youtube/voice.md</bdi> واملأه، أو أرسل لـ <bdi dir="ltr">Claude</bdi> ثلاثة من فيديوهاتك واطلب: «اكتب ملف voice.md من هذه». عشر دقائق هنا تجعل السكربتات تشبهك أنت.</p>
+
+<h2>ما يجب أن تعرفه</h2>
+<ul class="steps">
+<li>تقييم الهوك تقدير يساعدك على المراجعة، وليس توقعاً لعدد المشاهدات.</li>
+<li><bdi dir="ltr">/yt-viral</bdi> يقرأ الصفحات العامة فقط، ولا يدخل إلى حسابك أبداً.</li>
+<li>لا تخترع المهارات أرقاماً: إذا احتاجت رقماً لا تملكه تسألك عنه.</li>
+</ul>
+<p class="src">المعلومات من مستودع المهارة على <a href="https://github.com/Jakeschincariol/youtube-agent-skill" dir="ltr">GitHub</a> (رخصة MIT). تم التحقق بتاريخ 12 كانون الأول 2026.</p>
+
+<div class="cta-box">
+<h3>تريد أدوات مثل هذه؟</h3>
+<p>أنشر باستمرار أداةً مجانية مفيدة مع طريقة استخدامها. تابعني على إنستغرام ليصلك كل جديد.</p>
+<a class="btn" href="https://www.instagram.com/sabbah.mkt/">تابع <bdi dir="ltr">@sabbah.mkt</bdi></a><a class="btn alt" href="/free/">بقية الملفات</a>
+</div>
+
+<footer>© 2026 sabbah.mkt</footer>
+</div>
+</body>
+</html>
