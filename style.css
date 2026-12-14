@@ -123,3 +123,12 @@ header.top nav a.lng{font-family:Inter;font-weight:800;font-size:14px;border:1px
 header.top nav a.lng:hover{border-color:var(--acc)}
 .lng-float{position:absolute;top:16px;inset-inline-end:16px;font-family:Inter;font-weight:800;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:30px;padding:6px 12px}
 .lng-float:hover{border-color:var(--acc)}
+/* v3.1 — mobile header fits every width (2026-12-14): nav wraps instead of overflowing */
+@media (max-width:640px){
+header.top{flex-direction:column;gap:8px}
+header.top nav{flex-wrap:wrap;justify-content:center;white-space:normal;gap:4px 2px;max-width:100%}
+header.top nav a{font-size:14px;padding:6px 10px}
+header.top nav a.lng{padding:4px 12px;margin-inline-start:4px}
+}
+@media (max-width:360px){header.top nav a{font-size:13px;padding:5px 7px}}
+@media (max-width:640px){header.top{position:relative}header.top nav a.lng{position:absolute;top:14px;right:0;margin:0}}
