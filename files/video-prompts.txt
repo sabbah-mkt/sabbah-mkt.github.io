@@ -1,0 +1,25 @@
+VIDEO · نصوص جاهزة للنسخ · sabbah.mkt
+استبدل ما بين الأقواس [ ] بمعلومات منتجك. اترك النصوص بالإنجليزية، لأن أدوات الفيديو تلتزم بها أكثر.
+
+========== 1) PRODUCT SHEET (أرفق صورة المنتج) ==========
+Create a product reference sheet of the exact product in the attached photo. Clean light background, soft studio light. Show five labelled views: FRONT, 3/4, SIDE, BACK, CLOSE DETAIL. Add three colour swatches taken from the product. Keep the shape, colour, material and proportions identical in every view. Do not add any logo or text that is not in the photo.
+
+========== 2) MODEL SHEET ==========
+Create a character reference sheet of one fictional person: [age, look, for example: man, early 30s, short dark hair, light beard], wearing [clothes]. Clean light background. Show: FULL BODY, FACE FRONT, FACE SIDE, HOLDING THE PRODUCT. Same face, hair and clothes in every view. Realistic skin. Not a real or famous person.
+
+========== 3) LOCATION SHEET ==========
+Create a location reference sheet of [place, for example: a quiet sandy beach at golden hour]. Show: WIDE VIEW, SKY, GROUND TEXTURE, ONE KEY DETAIL. Add four colour swatches. Same light and time of day in every view. No people, no text, no logos.
+
+========== 4) VIDEO PROMPT (أرفق الأوراق الثلاث) ==========
+Vertical 9:16, 12 seconds, 4 shots, cinematic commercial, [light, for example: warm golden hour], 35mm lens look, natural skin and real materials.
+PRODUCT: [one-line description of the product]. Match the product reference sheet exactly. Keep its shape, colour and proportions identical in every shot.
+MODEL: match the model reference sheet. LOCATION: match the location reference sheet.
+0-3s: [the person in motion, wide shot, low angle, camera follows].
+3-6s: [the person uses the product, close-up, camera still].
+6-9s: [the person with the product, medium shot, camera slowly circles].
+9-12s: [the product alone, still shot, clean empty space above it].
+SOUND: [natural sound of the place], no music.
+No speech, no text, no captions, no logos, no watermark.
+
+========== 5) إذا لم تركّب الـ skill: الصق هذا في Claude أو ChatGPT ==========
+You are a commercial director. I will send a product photo and one idea. First describe the product in one line. Then write a storyboard for a 12-second vertical ad with 4 shots in a table: time, shot, camera, what happens. One action and one camera move per shot, the product visible in at least 3 shots and alone in the last one. Ask me to approve it. After I approve, write one ready video prompt in English with exact time ranges. Reply to me in Arabic. My idea: [اكتب فكرتك هنا].
